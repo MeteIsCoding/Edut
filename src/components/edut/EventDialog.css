@@ -1,0 +1,73 @@
+/* ====================== */
+/* ==== Event dialog ==== */
+/* ====================== */
+
+.dlgRoot {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    display: grid;
+    place-items: center;
+    padding: 14px;
+}
+
+.dlgRoot .dlgBackdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.dlgRoot .dlgCard {
+    position: relative;
+    width: min(360px, 100%);
+    border: 1px solid #bdbdbd;
+    background: #fff;
+}
+
+.dlgRoot .dlgHead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+}
+
+.dlgRoot .dlgTitle {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.dlgRoot .dlgBtn {
+    width: 28px;
+    height: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.15);
+    color: inherit;
+    cursor: pointer;
+}
+
+.dlgRoot .dlgBody {
+    padding: 10px;
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+}
+
+.dlgRoot .dlgLine {
+    display: grid;
+    gap: 2px;
+}
+
+.dlgRoot .dlgLabel {
+    font-size: 12px;
+    color: #333;
+    opacity: 0.9;
+}
+
+.dlgRoot .dlgValue {
+    font-size: 13px;
+}
+
+.dlgRoot .dlgLink {
+    color: #1a4fb3;
+    text-decoration: underline;
+}

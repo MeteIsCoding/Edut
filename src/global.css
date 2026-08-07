@@ -1,0 +1,19 @@
+/* ===================== */
+/* ==== Global base ==== */
+/* ===================== */
+
+html,
+body {
+    height: 100vh;
+    margin: 0;
+}
+
+body {
+    overflow: hidden;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}

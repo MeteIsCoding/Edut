@@ -1,0 +1,42 @@
+/* ================== */
+/* ==== App root ==== */
+/* ================== */
+
+.appRoot {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #f4f4f4;
+    color: #111;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.appRoot .appMain {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    overflow: hidden;
+}
+
+.appRoot .appError {
+    border: 1px solid #a40000;
+    background: #ffecec;
+    color: #6b0000;
+    padding: 6px 8px;
+    font-size: 13px;
+}
+
+/* ========================================= */
+/* ===== Mobile browsers with bottom UI ==== */
+/* ========================================= */
+
+@media (max-width: 640px) {
+    .appRoot {
+        padding-bottom: max(7rem, env(safe-area-inset-bottom));
+    }
+}

@@ -1,0 +1,107 @@
+/* ==================== */
+/* ==== Header bar ==== */
+/* ==================== */
+
+.headerRoot {
+  border-bottom: 1px solid #c8c8c8;
+  background: #fff;
+}
+
+.headerRoot .headerInner {
+  height: 38px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerRoot .brand {
+  align-content: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 6px;
+  text-decoration: inherit;
+  color: inherit;
+}
+
+.headerRoot .brand .edutName {
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.2px;
+}
+
+.headerRoot .brand .icon {
+  width:  24px;
+  height: 24px;
+}
+
+.headerRoot .weekNav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.headerRoot .weekLabel {
+  font-size: 13px;
+  color: #222;
+  min-width: 150px;
+  text-align: center;
+}
+
+.headerRoot .btn {
+  width: 30px;
+  height: 26px;
+  border: 1px solid #9f9f9f;
+  background: #efefef;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.headerRoot .btn:focus {
+  outline: 2px solid #000;
+  outline-offset: 1px;
+}
+
+/* ========================== */
+/* ==== Top progress bar ==== */
+/* ========================== */
+
+.headerRoot .topProg {
+  height: 3px;
+  width: 100%;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.headerRoot .topProg.on {
+  opacity: 1;
+}
+
+.headerRoot .topProgInner {
+  height: 100%;
+  width: 40%;
+  background: linear-gradient(90deg, #8cb6ff, #1f6bff, #8cb6ff);
+  animation: xpSlide 1.1s linear infinite;
+}
+
+@keyframes xpSlide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(320%);
+  }
+}
+
+/* ================ */
+/* ==== Mobile ==== */
+/* ================ */
+
+@media (max-width: 680px) {
+  .headerRoot .weekLabel {
+    min-width: 120px;
+    font-size: 12px;
+  }
+}
+
